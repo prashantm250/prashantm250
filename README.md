@@ -7,6 +7,7 @@ I'm an aspiring **Data Analyst** with hands-on experience in **SQL, Python, Exce
 My portfolio includes end-to-end analytics projects such as:
 - 🛒 E-Commerce Customer Behavior Analysis (SQL)
 - 🏥 Healthcare Analytics Dashboard (Python, SQL & Power BI)
+- 📱 Social Media & Mental Health Analysis (Python, SQL & Power BI)
 
 I'm continuously improving my skills in **Statistics, Advanced SQL, Power BI, and Machine Learning** while building practical projects that solve real-world business problems.
 
@@ -41,24 +42,24 @@ I'm continuously improving my skills in **Statistics, Advanced SQL, Power BI, an
 - Patient Satisfaction
 - Interactive Power BI Dashboard
 
+### 📱 Social Media & Mental Health Analysis
+- Screen Time & Wellbeing Analysis
+- Anxiety, FOMO & Loneliness Insights
+- Digital Detox Effectiveness
+- Sleep vs Mental Health Analysis
+- User Segmentation & Risk Analysis
+- Interactive Power BI Dashboard
+
 ---
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
-- Email: your-email@example.com
+- LinkedIn: https://www.linkedin.com/in/prashant-myakal-10233626a/
+- Email: prashantmyakal145@gmail.com
 
-<!--
-**prashantm250/prashantm250** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+-
